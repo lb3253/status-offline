@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Status Offline — less screen, more life</title>
+<meta name="description" content="Simple, honest ideas and tools for spending less time on screens. No pop-ups, no tracking, no endless feed.">
+<style>
+  :root {
+    --paper: #f6f3ec;
+    --ink: #1d1c1a;
+    --soft: #6b6760;
+    --line: #d9d4c8;
+    --card: #fffdf8;
+    --accent: #2f5d50;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #161614;
+      --ink: #ebe7de;
+      --soft: #9c978c;
+      --line: #33312c;
+      --card: #1e1d1a;
+      --accent: #8fc7b3;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    font-size: 19px;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 22px; }
+  .mono {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  a { color: var(--accent); text-underline-offset: 3px; }
+
+  header { padding: 28px 0 0; }
+  .bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  .status { display: inline-flex; align-items: center; gap: 9px; color: var(--soft); }
+  .dot { width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--soft); }
+  nav a { color: var(--soft); text-decoration: none; margin-left: 18px; }
+  nav a:first-child { margin-left: 0; }
+  nav a:hover { color: var(--ink); }
+
+  .hero { padding: 84px 0 64px; }
+  h1 { font-size: clamp(44px, 9vw, 72px); line-height: 1.02; margin: 0 0 22px; font-weight: 400; letter-spacing: -0.02em; }
+  .lede { font-size: 22px; color: var(--soft); margin: 0; max-width: 30em; }
+
+  section { padding: 54px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 30px; font-weight: 400; margin: 6px 0 18px; letter-spacing: -0.01em; }
+  .label { color: var(--soft); }
+  .note { color: var(--soft); }
+
+  .simple ul { list-style: none; padding: 0; margin: 20px 0 0; }
+  .simple li { padding: 9px 0 9px 26px; position: relative; }
+  .simple li::before { content: "—"; position: absolute; left: 0; color: var(--soft); }
+
+  .entry { padding: 22px 0; border-bottom: 1px dashed var(--line); }
+  .entry:last-child { border-bottom: 0; }
+  .entry h3 { font-size: 22px; font-weight: 400; margin: 0 0 6px; }
+  .entry p { margin: 0; }
+  .num { color: var(--soft); margin-right: 10px; }
+
+  .group { margin-top: 34px; }
+  .group > h3 { font-size: 21px; font-weight: 400; font-style: italic; margin: 0 0 4px; }
+  .group > p { margin: 0 0 14px; color: var(--soft); font-size: 17px; }
+  .item { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; margin-bottom: 10px; }
+  .item strong { font-weight: 600; }
+  .item p { margin: 4px 0 8px; font-size: 17px; }
+  .item a { font-size: 16px; }
+
+  .free ol { padding-left: 22px; margin: 0; }
+  .free li { padding: 6px 0; }
+
+  footer { padding: 44px 0 70px; border-top: 1px solid var(--line); color: var(--soft); font-size: 16px; }
+  footer p { margin: 0 0 14px; }
+  .end { text-align: center; padding: 30px 0 0; color: var(--ink); }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="bar">
+    <span class="status mono"><span class="dot" aria-hidden="true"></span>Status: Offline</span>
+    <nav class="mono">
+      <a href="#why">Why</a>
+      <a href="#free">Free</a>
+      <a href="#tools">Tools</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <h1>Go offline.<br>On purpose.</h1>
+    <p class="lede">Simple ideas and a few good tools for spending less time on screens, and more time on everything else.</p>
+  </div>
+
+  <section class="simple">
+    <div class="label mono">About this site</div>
+    <h2>This site is simple for a reason.</h2>
+    <p>Most of the internet is built to keep you scrolling. This page is built to let you leave.</p>
+    <ul>
+      <li>No pop-ups. No autoplay. No notifications.</li>
+      <li>No endless feed. The page has a bottom, and you can reach it in a few minutes.</li>
+      <li>No tracking scripts following you around.</li>
+      <li>Read what helps, then close the tab. That counts as a win here.</li>
+    </ul>
+  </section>
+
+  <section id="why">
+    <div class="label mono">Why go offline</div>
+    <h2>What you get back</h2>
+    <p class="note">Short notes on what changes when the screen goes dark. More personal entries are coming.</p>
+
+    <!-- DRAFT ENTRIES: placeholder copy for Luis to rewrite in his own voice -->
+    <div class="entry">
+      <h3><span class="num mono">01</span>Your attention</h3>
+      <p>Every buzz and badge pulls a little focus away, and it takes a while to get it back. With the phone out of reach, you can stay with one thing long enough to finish it: a book chapter, a project, a thought.</p>
+    </div>
+    <div class="entry">
+      <h3><span class="num mono">02</span>Your time</h3>
+      <p>Do the math once. Three hours a day on a phone adds up to about 45 full days a year. Even getting one of those hours back is two weeks of your life, every year.</p>
+    </div>
+    <div class="entry">
+      <h3><span class="num mono">03</span>Your sleep</h3>
+      <p>"Just five minutes" in bed rarely stays five minutes. When the phone sleeps in another room, the last thing you see at night and the first thing you see in the morning is your own life, not everyone else's.</p>
+    </div>
+    <div class="entry">
+      <h3><span class="num mono">04</span>Your conversations</h3>
+      <p>People can tell when you are half listening. A phone face-down on the table still takes up space in the conversation. Put it away entirely and dinner gets longer, louder and better.</p>
+    </div>
+    <div class="entry">
+      <h3><span class="num mono">05</span>Your boredom</h3>
+      <p>Boredom used to be where ideas came from: in line, on a walk, in the shower. When every empty minute gets filled by a screen, that space disappears. Leave a few gaps open and see what shows up.</p>
+    </div>
+    <div class="entry">
+      <h3><span class="num mono">06</span>Your own pace</h3>
+      <p>A feed shows you everyone's best moments at once, all day. Step away and the comparison quiets down. Your day goes back to being measured by what you did, not by what you saw.</p>
+    </div>
+  </section>
+
+  <section id="free" class="free">
+    <div class="label mono">Start free</div>
+    <h2>Five things to try before you buy anything</h2>
+    <ol>
+      <li><strong>Charge your phone outside the bedroom.</strong> This one change does more than most apps.</li>
+      <li><strong>Turn the screen gray.</strong> Grayscale mode makes every app less tempting. It is in your accessibility settings.</li>
+      <li><strong>Turn off every notification that is not from a person.</strong> Keep calls and texts. Drop the rest.</li>
+      <li><strong>Move the worst apps off your home screen.</strong> If you have to search for it, you open it less.</li>
+      <li><strong>Pick one phone-free hour a day.</strong> Dinner, the first hour awake, or the last hour before bed.</li>
+    </ol>
+  </section>
+
+  <section id="tools">
+    <div class="label mono">Tools</div>
+    <h2>Things that make offline easier</h2>
+    <p class="note">You do not need to buy anything to use your phone less. But the right tool can make a habit stick. These are products built for exactly that.</p>
+
+    <!-- LINKS: these point to official product pages for now. Swap in affiliate links once approved for each program. -->
+
+    <div class="group">
+      <h3>Block it</h3>
+      <p>For when willpower is not enough.</p>
+      <div class="item">
+        <strong>Brick</strong>
+        <p>A small device you tap with your phone to block distracting apps. To unblock them, you have to walk back and tap it again. No battery, no subscription.</p>
+        <a href="https://getbrick.com" rel="noopener sponsored">See Brick →</a>
+      </div>
+      <div class="item">
+        <strong>Timed lock box</strong>
+        <p>A box with a timer on the lid. Phone goes in, timer gets set, and it does not open until time is up.</p>
+        <a href="https://www.amazon.com/s?k=timed+phone+lock+box" rel="noopener sponsored">Browse lock boxes →</a>
+      </div>
+      <div class="item">
+        <strong>Freedom</strong>
+        <p>An app and website blocker that works across your phone and computer, so the distraction does not just move to another screen.</p>
+        <a href="https://freedom.to" rel="noopener sponsored">See Freedom →</a>
+      </div>
+    </div>
+
+    <div class="group">
+      <h3>Swap the phone</h3>
+      <p>Phones that do less, on purpose.</p>
+      <div class="item">
+        <strong>Light Phone</strong>
+        <p>A minimalist phone for calls, texts and a few simple tools. No social media, no browser, no feed.</p>
+        <a href="https://www.thelightphone.com" rel="noopener sponsored">See Light Phone →</a>
+      </div>
+      <div class="item">
+        <strong>Mudita Kompakt</strong>
+        <p>A small phone with a black-and-white E Ink screen, built for people who want to stay reachable without staying glued.</p>
+        <a href="https://mudita.com" rel="noopener sponsored">See Mudita →</a>
+      </div>
+      <div class="item">
+        <strong>Wisephone</strong>
+        <p>A touchscreen phone with only the essential tools and none of the infinite ones.</p>
+        <a href="https://wisephone.com" rel="noopener sponsored">See Wisephone →</a>
+      </div>
+    </div>
+
+    <div class="group">
+      <h3>Fix the bedroom</h3>
+      <p>Most people's alarm clock is also their biggest distraction.</p>
+      <div class="item">
+        <strong>A real alarm clock</strong>
+        <p>The cheapest fix on this page. Once a clock wakes you up, the phone has no reason to be next to your bed.</p>
+        <a href="https://www.amazon.com/s?k=analog+alarm+clock" rel="noopener sponsored">Browse alarm clocks →</a>
+      </div>
+      <div class="item">
+        <strong>Hatch Restore</strong>
+        <p>A bedside light, sound machine and sunrise alarm in one, made to replace the phone in your wind-down routine.</p>
+        <a href="https://www.hatch.co" rel="noopener sponsored">See Hatch →</a>
+      </div>
+      <div class="item">
+        <strong>Loftie Clock</strong>
+        <p>An alarm clock with built-in sounds and a gentle two-stage alarm, so the phone can stay in another room.</p>
+        <a href="https://byloftie.com" rel="noopener sponsored">See Loftie →</a>
+      </div>
+    </div>
+
+    <div class="group">
+      <h3>Fill the gap</h3>
+      <p>Taking the phone away works better when something good takes its place.</p>
+      <div class="item">
+        <strong>Paper books</strong>
+        <p>Still the best screen replacement ever made. Bookshop.org sells online and supports local, independent bookstores.</p>
+        <a href="https://bookshop.org" rel="noopener sponsored">Browse Bookshop.org →</a>
+      </div>
+      <div class="item">
+        <strong>An e-reader</strong>
+        <p>One screen that only does one thing. Holds a whole library and none of your apps.</p>
+        <a href="https://www.amazon.com/s?k=e-reader" rel="noopener sponsored">Browse e-readers →</a>
+      </div>
+      <div class="item">
+        <strong>A notebook and a pen</strong>
+        <p>For lists, plans and thoughts that would otherwise send you back to your phone.</p>
+        <a href="https://www.amazon.com/s?k=notebook+journal" rel="noopener sponsored">Browse notebooks →</a>
+      </div>
+      <div class="item">
+        <strong>Puzzles and board games</strong>
+        <p>Something for your hands, or for the whole table.</p>
+        <a href="https://www.amazon.com/s?k=jigsaw+puzzles+board+games" rel="noopener sponsored">Browse games →</a>
+      </div>
+    </div>
+
+    <div class="group">
+      <h3>For kids</h3>
+      <p>A first phone does not have to be a smartphone.</p>
+      <div class="item">
+        <strong>Pinwheel</strong>
+        <p>A kids' phone with parent-managed contacts and apps, and no social media or open web browser.</p>
+        <a href="https://www.pinwheel.com" rel="noopener sponsored">See Pinwheel →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p><strong>Disclosure.</strong> Some links on this site are affiliate links. If you buy through one, Status Offline may earn a small commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. We only list things that help people spend less time on screens.</p>
+  <p class="mono">Status Offline · Draft v0.1</p>
+  <p class="end">That's the whole page. You can close this tab now.</p>
+</footer>
+
+</body>
+</html>
